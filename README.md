@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m servo_pwm_calibrator "{"angle_deg":90,"angle_min_deg":0,"angle_max_deg":180,"pulse_min_us":500,"pulse_max_us":2500}"
+py -m servo_pwm_calibrator '{"angle_deg":90,"angle_min_deg":0,"angle_max_deg":180,"pulse_min_us":500,"pulse_max_us":2500}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
